@@ -6,7 +6,7 @@ I'm Louise, a broadcast engineer at a French broadcast service provider. I get d
 
 I'm not a developer or software engineer. I can write very basic JS and Python, but that's about it. Most of the code here was written with Claude, and I don't have the skills to properly audit it.
 
-## What this is, what it is not.
+## What this is, what it's not.
 
 Most of these repos are tools I needed at a specific moment for a project, whether personal or for work: simulating APIs to build against, testing a specific feature, or standing in for a commercial product I didn't have access to.
 
